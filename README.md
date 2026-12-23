@@ -14,7 +14,8 @@ keine veränderten Anfragen an den Spielserver, es wird kein Spielcode veränder
 es wird nichts automatisch geklickt oder gesammelt.
 
 **Anleitungen und Antworten** gibt es als ausführliche Dokumentation:
-<https://smartonaut.github.io/siedler-sammel-finder/>
+<https://smartonaut.github.io/siedler-sammel-finder/> · als Wiki auch direkt hier:
+[Wiki](https://github.com/smartonaut/siedler-sammel-finder/wiki)
 
 ## Installation
 
