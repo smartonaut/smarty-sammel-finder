@@ -94,10 +94,20 @@ Nutzungsbedingungen des Spiels widersprechen. Das Repo enthält keine
 Spieldateien — nur ein selbst gezeichnetes Markerbild und eine Liste von
 Sprite-Kennungen.
 
-Vorbild und jahrelang gepflegte Referenz für dieselbe Idee ist
-[Pinky](https://github.com/perceptron8/pinky.ext) (perceptron8) — von dort stammt
-kein Code und keine Datei; der Abgleich diente nur als Gegenprobe für die eigene
-Liste.
+## Danke
+
+Danke an **Michał Sobkiewicz** (GitHub: [perceptron8](https://github.com/perceptron8)),
+den Entwickler von **Pinky** — [github.com/perceptron8/pinky.ext](https://github.com/perceptron8/pinky.ext),
+erhältlich für Chrome, Edge, Firefox und Opera.
+
+Die Idee, die jahrelange Pflege der Sprite-Liste und die Selbstverständlichkeit,
+mit der das alles kostenlos und ohne Konto funktioniert, kommen von ihm. Wenn dir
+dieser Nachbau hilft, lohnt ein Blick auf das Original.
+
+Dieses Projekt ist ein Nachbau für Chromium-Browser mit eigenem Marker und eigener
+Liste; von dort stammt kein Code und keine Datei, der Abgleich diente nur als
+Gegenprobe. Wer die ursprüngliche Arbeit nutzt oder mag, sollte dort vorbeischauen
+und sie unterstützen.
 
 ## Lizenz
 
