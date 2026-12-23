@@ -100,9 +100,13 @@ Danke an **Michał Sobkiewicz** (GitHub: [perceptron8](https://github.com/percep
 den Entwickler von **Pinky** — [github.com/perceptron8/pinky.ext](https://github.com/perceptron8/pinky.ext),
 erhältlich für Chrome, Edge, Firefox und Opera.
 
-Die Idee, die jahrelange Pflege der Sprite-Liste und die Selbstverständlichkeit,
+Die Idee, die über Jahre gepflegte Sprite-Liste und die Selbstverständlichkeit,
 mit der das alles kostenlos und ohne Konto funktioniert, kommen von ihm. Wenn dir
 dieser Nachbau hilft, lohnt ein Blick auf das Original.
+
+Stand des Originals: letzte Änderung im Repo am 22.10.2025 (Fassung 0.7.0). Neue
+Sammelobjekte, die das Spiel seither ergänzt hat, können dort fehlen — deshalb
+führt dieses Projekt seine eigene Liste und pflegt sie weiter.
 
 Dieses Projekt ist ein Nachbau für Chromium-Browser mit eigenem Marker und eigener
 Liste; von dort stammt kein Code und keine Datei, der Abgleich diente nur als
