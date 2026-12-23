@@ -1,0 +1,7 @@
+title: Siedler Sammel-Finder
+description: Browser-Erweiterung, die Sammelobjekte in Die Siedler Online sichtbar macht - für Chrome, Edge, Brave, Opera und Firefox.
+lang: de
+theme: jekyll-theme-cayman
+show_downloads: true
+plugins:
+  - jekyll-seo-tag

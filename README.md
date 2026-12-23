@@ -1,14 +1,20 @@
 # Siedler Sammel-Finder
 
-Kleine Browser-Erweiterung, die Sammelobjekte in **Die Siedler Online** sichtbar
-macht: Fässer, Kräuter, Vogelscheuchen, Banner, Zuckerstangen, Glocken,
-Lebkuchenmänner und die übrigen Sammelstücke auf der Karte werden durch einen
-blau-gelben Wimpel ersetzt und sind damit auch auf Schnee nicht zu übersehen.
+**Sammelobjekte in Die Siedler Online finden — mit einem Blick auf die Karte.**
+Kleine, kostenlose Browser-Erweiterung für Chrome, Edge, Brave, Opera und Firefox,
+die Kräuter, Fässer, Vogelscheuchen, Banner, Zuckerstangen, Glocken,
+Lebkuchenmänner und alle übrigen Sammelstücke durch einen blau-gelben Wimpel
+markiert — auch auf Schnee und im dunklen Gelände gut zu sehen.
+
+![Marker auf Schnee, Wiese und dunklem Untergrund](docs/img/marker-vorschau.png)
 
 Die Erweiterung tauscht **ausschließlich im eigenen Browser** die Bild-Anfragen
 bestimmter Spiel-Sprites gegen ein Markerbild (`declarativeNetRequest`). Es gehen
 keine veränderten Anfragen an den Spielserver, es wird kein Spielcode verändert,
 es wird nichts automatisch geklickt oder gesammelt.
+
+**Anleitungen und Antworten** gibt es als ausführliche Dokumentation:
+<https://smartonaut.github.io/siedler-sammel-finder/>
 
 ## Installation
 
@@ -85,6 +91,28 @@ npx web-ext lint --source-dir dist/firefox
   laden ihre Sprites von anderen Hosts mit eigenen Hashes.
 * Kein Anspruch auf Vollständigkeit: die Liste wächst mit jeder Gegenprobe.
 * Kein Safari-Paket.
+
+## Dokumentation
+
+| Thema | Seite |
+|---|---|
+| Installation in Chrome, Edge, Brave, Opera, Vivaldi | [docs/installation-chromium.md](docs/installation-chromium.md) |
+| Installation in Firefox | [docs/installation-firefox.md](docs/installation-firefox.md) |
+| Welche Sammelobjekte markiert werden | [docs/sammelobjekte.md](docs/sammelobjekte.md) |
+| Häufige Fragen | [docs/faq.md](docs/faq.md) |
+| Es passiert nichts — Checkliste | [docs/problembehandlung.md](docs/problembehandlung.md) |
+| Datenschutz | [docs/datenschutz.md](docs/datenschutz.md) |
+| Selbst bauen und Liste pflegen | [docs/selbst-bauen.md](docs/selbst-bauen.md) |
+| Versionsverlauf | [docs/changelog.md](docs/changelog.md) |
+
+## Kurz gefragt
+
+**Kostenlos?** Ja — kein Konto, keine Werbung, keine Anmeldung.
+**Sammelt es automatisch?** Nein, es zeigt nur Marker; geklickt wird selbst.
+**Sammelt es Daten?** Nein, siehe [Datenschutz](docs/datenschutz.md).
+**Andere Sprachversionen?** Derzeit nur `diesiedleronline.de`.
+**Nach einem Spiel-Update kein Marker?** Dann müssen neue Bild-Kennungen in die
+Liste — siehe [Liste pflegen](docs/selbst-bauen.md).
 
 ## Rechtliches
 
