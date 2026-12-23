@@ -30,11 +30,16 @@ entpacke es in einen Ordner, den du nicht mehr verschiebst.
 2. **Entwicklermodus** oben rechts einschalten.
 3. **Entpackte Erweiterung laden** → Ordner auswählen.
 
-## Opera
+## Opera und Opera GX
 
 1. `opera://extensions` öffnen.
 2. **Entwicklermodus** einschalten (oben rechts).
 3. **Entpackte Erweiterung laden** → Ordner auswählen.
+
+Opera und Opera GX nutzen dieselbe Technik wie Chrome; die Erweiterung ist mit
+**Opera 143** getestet (Sammel-Hash liefert das Markerbild, ein Nicht-Sammel-Hash
+bleibt unverändert). Opera kann zusätzlich Erweiterungen aus dem Chrome Web Store
+installieren — sobald dort veröffentlicht, geht es auch ohne ZIP.
 
 ## Vivaldi
 

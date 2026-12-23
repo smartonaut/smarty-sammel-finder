@@ -93,6 +93,17 @@ npx web-ext lint --source-dir dist/firefox
 * Kein Anspruch auf Vollständigkeit: die Liste wächst mit jeder Gegenprobe.
 * Kein Safari-Paket.
 
+## Getestet mit
+
+| Browser | Ergebnis |
+|---|---|
+| Brave (Chromium 158) | Ende-zu-Ende-Test bestanden |
+| Opera 143 (Chromium 160) | Ende-zu-Ende-Test bestanden |
+| Firefox 161 | temporär installiert, `web-ext lint` ohne Fehler |
+
+Chrome, Edge und Vivaldi nutzen dieselbe Fassung wie Brave und Opera. Wie man in
+den Stores veröffentlicht: [docs/veroeffentlichung.md](docs/veroeffentlichung.md).
+
 ## Dokumentation
 
 | Thema | Seite |
@@ -105,6 +116,7 @@ npx web-ext lint --source-dir dist/firefox
 | Datenschutz | [docs/datenschutz.md](docs/datenschutz.md) |
 | Selbst bauen und Liste pflegen | [docs/selbst-bauen.md](docs/selbst-bauen.md) |
 | Versionsverlauf | [docs/changelog.md](docs/changelog.md) |
+| Veröffentlichung in den Stores | [docs/veroeffentlichung.md](docs/veroeffentlichung.md) |
 
 ## Kurz gefragt
 
