@@ -5,3 +5,4 @@ theme: jekyll-theme-cayman
 show_downloads: true
 plugins:
   - jekyll-seo-tag
+  - jekyll-sitemap
