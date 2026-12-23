@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://smartonaut.github.io/siedler-sammel-finder/sitemap.xml
+Sitemap: https://smartonaut.github.io/smarty-sammel-finder/sitemap.xml
