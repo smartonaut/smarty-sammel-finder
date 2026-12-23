@@ -1,0 +1,48 @@
+{
+ "manifest_version": 3,
+ "name": "Siedler Sammel-Finder",
+ "version": "1.0.1",
+ "description": "Markiert Sammelobjekte (Faesser, Kraeuter, Vogelscheuchen, Banner, Zuckerstangen u.a.) in Die Siedler Online. Rein clientseitig: es werden nur Bild-Anfragen des eigenen Browsers auf ein Marker-Bild umgebogen.",
+ "icons": {
+  "48": "icon-48.png",
+  "128": "icon-128.png"
+ },
+ "action": {
+  "default_title": "Siedler Sammel-Finder",
+  "default_popup": "popup.html",
+  "default_icon": {
+   "48": "icon-48.png",
+   "128": "icon-128.png"
+  }
+ },
+ "permissions": [
+  "declarativeNetRequest",
+  "storage"
+ ],
+ "host_permissions": [
+  "https://www.diesiedleronline.de/*"
+ ],
+ "web_accessible_resources": [
+  {
+   "resources": [
+    "marker.png"
+   ],
+   "matches": [
+    "https://www.diesiedleronline.de/*"
+   ]
+  }
+ ],
+ "declarative_net_request": {
+  "rule_resources": [
+   {
+    "id": "ruleset1",
+    "enabled": true,
+    "path": "rules.json"
+   }
+  ]
+ },
+ "minimum_chrome_version": "88",
+ "background": {
+  "service_worker": "bg.js"
+ }
+}

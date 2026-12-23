@@ -1,0 +1,52 @@
+# Recherche- und Testdaten (bleiben lokal)
+neu/
+mcache/
+alt/
+audit/
+confirmed_dir/
+candidates_diff/
+dist/
+__pycache__/
+*.pyc
+*.sheet.png
+sheet*.png
+preview_marker.png
+kandidat*.png
+alt_sheet.png
+neu_sheet.png
+gfx_seen.txt
+loaded_hashes.txt
+*.log
+
+# erzeugte / abgeleitete Dateien
+ext/rules.json
+ext/manifest.firefox.json
+ext/_metadata/
+ext/marker_stern_alt.png
+
+# Geheimnisse und lokale Deploy-Artefakte
+deploy/ext.pem
+deploy/*.crx
+
+# Spiel-Sprites und Rohdaten bleiben lokal
+orig/
+*.bak*
+alt_names.txt
+neu_names.txt
+alt_benennung.txt
+neu_benennung.txt
+hue_map.txt
+gfx_harvest.py
+mk_rules.py
+candidates.txt
+confirmed.txt
+pinky_*.json
+pinky_*.png
+pinky_hashes.txt
+pinky_sheet_map.txt
+zoom_*.png
+verify_mode
+pinky_klon.py
+verifiziere.py
+sheet54.py
+/marker.png
