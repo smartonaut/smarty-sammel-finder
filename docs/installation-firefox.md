@@ -11,8 +11,8 @@ Browsers.
 
 ## Temporär (einfachster Weg)
 
-1. Paket `siedler-sammel-finder-<version>-firefox.zip` aus den
-   [Releases](https://github.com/smartonaut/siedler-sammel-finder/releases)
+1. Paket `smarty-sammel-finder-<version>-firefox.zip` aus den
+   [Releases](https://github.com/smartonaut/smarty-sammel-finder/releases)
    entpacken.
 2. `about:debugging#/runtime/this-firefox` öffnen.
 3. **Temporäre Erweiterung laden …** anklicken.

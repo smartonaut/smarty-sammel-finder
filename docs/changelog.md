@@ -1,9 +1,15 @@
 ---
 title: Changelog
-description: Versionsverlauf des Siedler Sammel-Finders.
+description: Versionsverlauf des Smarty Sammel Finder.
 ---
 
 # Changelog
+
+## 1.0.3
+
+* Neuer Name: **Smarty Sammel Finder**.
+* Opera 143 per Ende-zu-Ende-Test belegt, Opera GX ausdrücklich dokumentiert.
+* Anleitung zur Veröffentlichung in den Browser-Stores.
 
 ## 1.0.2
 

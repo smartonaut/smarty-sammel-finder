@@ -1,6 +1,6 @@
 ---
 title: Häufige Fragen (FAQ)
-description: Antworten zu Installation, Kosten, Konten, Bannrisiko, Vollständigkeit und Update-Verhalten des Siedler Sammel-Finders.
+description: Antworten zu Installation, Kosten, Konten, Bannrisiko, Vollständigkeit und Update-Verhalten des Smarty Sammel Finder.
 ---
 
 # Häufige Fragen

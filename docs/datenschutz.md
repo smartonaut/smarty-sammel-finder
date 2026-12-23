@@ -1,6 +1,6 @@
 ---
 title: Datenschutz
-description: Der Siedler Sammel-Finder sammelt keine Daten, sendet nichts an Server und braucht keine Konten.
+description: Der Smarty Sammel Finder sammelt keine Daten, sendet nichts an Server und braucht keine Konten.
 ---
 
 # Datenschutz

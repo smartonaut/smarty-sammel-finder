@@ -1,6 +1,6 @@
 ---
 title: Veröffentlichung in den Browser-Stores
-description: Was für Chrome Web Store, Microsoft Edge Add-ons, Opera Add-ons und addons.mozilla.org nötig ist — Stand und offene Schritte für den Siedler Sammel-Finder.
+description: Was für Chrome Web Store, Microsoft Edge Add-ons, Opera Add-ons und addons.mozilla.org nötig ist — Stand und offene Schritte für den Smarty Sammel Finder.
 ---
 
 # Veröffentlichung in den Stores
@@ -9,8 +9,8 @@ Die Pakete entstehen mit `python3 build.py`:
 
 | Paket | Ziel-Store |
 |---|---|
-| `dist/siedler-sammel-finder-<v>-chromium.zip` | Chrome Web Store, Microsoft Edge Add-ons, Opera Add-ons |
-| `dist/siedler-sammel-finder-<v>-firefox.zip` | addons.mozilla.org (AMO) |
+| `dist/smarty-sammel-finder-<v>-chromium.zip` | Chrome Web Store, Microsoft Edge Add-ons, Opera Add-ons |
+| `dist/smarty-sammel-finder-<v>-firefox.zip` | addons.mozilla.org (AMO) |
 
 Opera und Edge nehmen dasselbe ZIP wie Chrome — es ist dieselbe
 Manifest-V3-Fassung. Opera GX (der Gaming-Browser) nutzt dieselbe Technik.
@@ -21,7 +21,7 @@ Manifest-V3-Fassung. Opera GX (der Gaming-Browser) nutzt dieselbe Technik.
 * Die ZIP-Datei mit `manifest.json` im Wurzelverzeichnis.
 * Eine Beschreibung (kurz und lang) und mindestens ein Screenshot.
 * Eine Datenschutzerklärung als URL — vorhanden:
-  <https://smartonaut.github.io/siedler-sammel-finder/datenschutz.html>
+  <https://smartonaut.github.io/smarty-sammel-finder/datenschutz.html>
 * Angabe der Berechtigungen und ihrer Begründung (siehe unten).
 * Bei Opera zusätzlich eine Kategorie („Games" bzw. „Productivity") und Tags.
 

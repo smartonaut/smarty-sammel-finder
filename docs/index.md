@@ -1,9 +1,9 @@
 ---
-title: Siedler Sammel-Finder – Sammelobjekte in Die Siedler Online finden
+title: Smarty Sammel Finder – Sammelobjekte in Die Siedler Online finden
 description: Kostenlose Browser-Erweiterung für Die Siedler Online, die Kräuter, Fässer, Vogelscheuchen, Banner und alle anderen Sammelobjekte auf der Karte sichtbar macht. Für Chrome, Edge, Brave, Opera und Firefox.
 ---
 
-# Siedler Sammel-Finder
+# Smarty Sammel Finder
 
 **Sammelobjekte in Die Siedler Online finden, ohne die Karte abzusuchen.**
 
@@ -20,7 +20,7 @@ nichts automatisch geklickt oder eingesammelt.
 
 ## Schnellstart
 
-1. Passendes Paket herunterladen: [Releases](https://github.com/smartonaut/siedler-sammel-finder/releases)
+1. Passendes Paket herunterladen: [Releases](https://github.com/smartonaut/smarty-sammel-finder/releases)
 2. Entpacken und im Browser als entpackte Erweiterung laden — Anleitung je Browser:
    [Chrome, Edge, Brave, Opera](installation-chromium.md) ·
    [Firefox](installation-firefox.md)

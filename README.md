@@ -1,6 +1,7 @@
-# Siedler Sammel-Finder
+# Smarty Sammel Finder
 
 **Sammelobjekte in Die Siedler Online finden — mit einem Blick auf die Karte.**
+Kurzform: *SmaSamFin*.
 Kleine, kostenlose Browser-Erweiterung für Chrome, Edge, Brave, Opera und Firefox,
 die Kräuter, Fässer, Vogelscheuchen, Banner, Zuckerstangen, Glocken,
 Lebkuchenmänner und alle übrigen Sammelstücke durch einen blau-gelben Wimpel
@@ -14,8 +15,8 @@ keine veränderten Anfragen an den Spielserver, es wird kein Spielcode veränder
 es wird nichts automatisch geklickt oder gesammelt.
 
 **Anleitungen und Antworten** gibt es als ausführliche Dokumentation:
-<https://smartonaut.github.io/siedler-sammel-finder/> · als Wiki auch direkt hier:
-[Wiki](https://github.com/smartonaut/siedler-sammel-finder/wiki)
+<https://smartonaut.github.io/smarty-sammel-finder/> · als Wiki auch direkt hier:
+[Wiki](https://github.com/smartonaut/smarty-sammel-finder/wiki)
 
 ## Installation
 

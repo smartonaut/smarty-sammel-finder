@@ -1,14 +1,15 @@
 {
  "manifest_version": 3,
- "name": "Siedler Sammel-Finder",
- "version": "1.0.2",
- "description": "Markiert Sammelobjekte (Faesser, Kraeuter, Vogelscheuchen, Banner, Zuckerstangen u.a.) in Die Siedler Online. Rein clientseitig: es werden nur Bild-Anfragen des eigenen Browsers auf ein Marker-Bild umgebogen.",
+ "name": "Smarty Sammel Finder",
+ "short_name": "SmaSamFin",
+ "version": "1.0.3",
+ "description": "Smarty Sammel Finder markiert Sammelobjekte (Faesser, Kraeuter, Vogelscheuchen, Banner, Zuckerstangen u.a.) in Die Siedler Online. Rein clientseitig: es werden nur Bild-Anfragen des eigenen Browsers auf ein Marker-Bild umgebogen.",
  "icons": {
   "48": "icon-48.png",
   "128": "icon-128.png"
  },
  "action": {
-  "default_title": "Siedler Sammel-Finder",
+  "default_title": "Smarty Sammel Finder",
   "default_popup": "popup.html",
   "default_icon": {
    "48": "icon-48.png",

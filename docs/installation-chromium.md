@@ -1,13 +1,13 @@
 ---
 title: Installation in Chrome, Edge, Brave, Opera und Vivaldi
-description: Schritt-für-Schritt-Anleitung, wie du den Siedler Sammel-Finder in Chrome, Microsoft Edge, Brave, Opera oder Vivaldi installierst.
+description: Schritt-für-Schritt-Anleitung, wie du den Smarty Sammel Finder in Chrome, Microsoft Edge, Brave, Opera oder Vivaldi installierst.
 ---
 
 # Installation: Chrome, Edge, Brave, Opera, Vivaldi
 
 Diese Browser teilen dieselbe Erweiterungs-Technik. Nimm das Paket
-`siedler-sammel-finder-<version>-chromium.zip` aus den
-[Releases](https://github.com/smartonaut/siedler-sammel-finder/releases) und
+`smarty-sammel-finder-<version>-chromium.zip` aus den
+[Releases](https://github.com/smartonaut/smarty-sammel-finder/releases) und
 entpacke es in einen Ordner, den du nicht mehr verschiebst.
 
 ## Chrome

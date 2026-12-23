@@ -1,6 +1,6 @@
 ---
 title: Selbst bauen und die Liste pflegen
-description: Wie du den Siedler Sammel-Finder selbst baust, testest und die Liste der Sammelobjekte nach einem Spiel-Update aktualisierst.
+description: Wie du den Smarty Sammel Finder selbst baust, testest und die Liste der Sammelobjekte nach einem Spiel-Update aktualisierst.
 ---
 
 # Selbst bauen und die Liste pflegen

@@ -27,8 +27,9 @@ EXT = os.path.join(BASE, "ext")
 DIST = os.path.join(BASE, "dist")
 SRC = os.path.join(BASE, "collectibles.txt")
 
-NAME = "Siedler Sammel-Finder"
-DESCRIPTION = ("Markiert Sammelobjekte (Faesser, Kraeuter, Vogelscheuchen, Banner, "
+NAME = "Smarty Sammel Finder"
+SHORT_NAME = "SmaSamFin"  # Kurzform fuer Symbolleiste und Stores
+DESCRIPTION = ("Smarty Sammel Finder markiert Sammelobjekte (Faesser, Kraeuter, Vogelscheuchen, Banner, "
                "Zuckerstangen u.a.) in Die Siedler Online. Rein clientseitig: es werden "
                "nur Bild-Anfragen des eigenen Browsers auf ein Marker-Bild umgebogen.")
 HOSTS = ["https://www.diesiedleronline.de/*"]
@@ -66,6 +67,7 @@ def base_manifest(version):
     return {
         "manifest_version": 3,
         "name": NAME,
+        "short_name": SHORT_NAME,
         "version": version,
         "description": DESCRIPTION,
         "icons": {"48": "icon-48.png", "128": "icon-128.png"},
@@ -177,7 +179,7 @@ def main():
     copy_ext(os.path.join(DIST, "chromium"), cr)
     copy_ext(os.path.join(DIST, "firefox"), ff)
 
-    slug = "siedler-sammel-finder-%s" % version
+    slug = "smarty-sammel-finder-%s" % version
     sizes = {
         "chromium": zip_dir(os.path.join(DIST, "chromium"),
                             os.path.join(DIST, slug + "-chromium.zip")),

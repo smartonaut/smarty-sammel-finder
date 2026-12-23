@@ -24,6 +24,6 @@ description: Der Marker erscheint nicht? Diese Checkliste hilft bei Chrome, Edge
    Andere Skript- oder Werbeblocker können Anfragen umleiten. Testweise alle
    anderen Erweiterungen für die Spielseite deaktivieren.
 
-Hilft nichts davon, bitte ein [Issue](https://github.com/smartonaut/siedler-sammel-finder/issues)
+Hilft nichts davon, bitte ein [Issue](https://github.com/smartonaut/smarty-sammel-finder/issues)
 aufmachen mit: Browser und Version, Spielsprache, ob der Marker früher schon
 einmal erschien, und — falls vorhanden — einem Screenshot.
