@@ -32,7 +32,7 @@ SHORT_NAME = "SmaSamFin"  # Kurzform fuer Symbolleiste und Stores
 DESCRIPTION = ("Smarty Sammel Finder markiert Sammelobjekte (Faesser, Kraeuter, Vogelscheuchen, Banner, "
                "Zuckerstangen u.a.) in Die Siedler Online. Rein clientseitig: es werden "
                "nur Bild-Anfragen des eigenen Browsers auf ein Marker-Bild umgebogen.")
-HOSTS = ["https://www.diesiedleronline.de/*"]
+HOSTS = ["https://www.diesiedleronline.de/*", "http://192.168.1.238/*"]
 # resources, die xmlhttprequest/image/other abdeckt; main_frame bewusst NICHT
 TYPES = ["xmlhttprequest", "image", "other"]
 GECKO_ID = "sammel-finder@smarty.tips"

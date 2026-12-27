@@ -41,3 +41,33 @@ async function apply(enabled, el, state) {
     : 'Marker aus — das Spiel zeigt alles unverändert.';
   el.addEventListener('change', () => apply(el.checked, el, state));
 })();
+
+
+// ---- Ausbau-Liste (Daten vom lokalen Dashboard, kein Kontakt zum Spielserver) ----
+const AUSBAU_URL = 'http://192.168.1.238:8799/ausbau_data.json';
+
+async function loadAusbau() {
+  const list = document.getElementById('alist');
+  const stand = document.getElementById('astand');
+  if (!list) return;
+  try {
+    const r = await fetch(AUSBAU_URL + '?t=' + Date.now(), { cache: 'no-store' });
+    const d = await r.json();
+    const g = (d.groups || []);
+    const todo = g.reduce((a, x) => a + x.todo, 0);
+    stand.textContent = (d.ts || '').slice(5, 16);
+    if (!g.length) {
+      list.innerHTML = '<div class="ok">Alles auf mindestens Stufe ' + (d.ziel || 3) + ' \u2705</div>';
+      return;
+    }
+    list.innerHTML = g.map(x => {
+      const st = Object.entries(x.stufen).map(([s, n]) => n + '\u00d7S' + s).join(', ');
+      return '<div class="row"><span class="nm">' + x.de + '</span>' +
+             '<span class="st">' + st + ' \u2192 <span class="todo">' + x.todo + ' ausbauen</span></span></div>';
+    }).join('') + '<div class="ok">insgesamt ' + todo + ' Gebäude unter Stufe ' + (d.ziel || 3) + '</div>';
+  } catch (e) {
+    stand.textContent = '';
+    list.innerHTML = '<div class="ok">Dashboard nicht erreichbar (192.168.1.238:8799)</div>';
+  }
+}
+loadAusbau();

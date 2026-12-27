@@ -18,6 +18,15 @@ es wird nichts automatisch geklickt oder gesammelt.
 <https://smartonaut.github.io/smarty-sammel-finder/> · als Wiki auch direkt hier:
 [Wiki](https://github.com/smartonaut/smarty-sammel-finder/wiki)
 
+## Ausbau-Liste im Popup
+
+Seit 1.0.4 zeigt das Popup unter dem Schalter eine zweite Liste: **„Ausbau nötig“** —
+welche Gebäude noch unter Stufe 3 stehen (z. B. `Nadelholzforsthütte 6×S2, 2×S1 → 8 ausbauen`).
+Die Zahlen kommen vom lokalen DSO-Dashboard im eigenen Netz (`http://192.168.1.238:8799/ausbau_data.json`);
+die Erweiterung fragt **nichts** beim Spielserver ab und schickt nichts dorthin.
+Dafür ist im Manifest der Host `http://192.168.1.238/*` eingetragen — ohne das Dashboard
+im LAN bleibt der Abschnitt leer und meldet „Dashboard nicht erreichbar“.
+
 ## Installation
 
 Fertige Pakete liegen unter [Releases](../../releases) bzw. entstehen mit

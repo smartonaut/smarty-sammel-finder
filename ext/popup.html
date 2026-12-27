@@ -24,6 +24,15 @@
   a { color: #1c60f0; text-decoration: none; }
   a:hover { text-decoration: underline; }
   .foot { margin-top: 12px; font-size: 11px; opacity: .55; }
+  .ausbau { margin-top: 12px; padding-top: 10px; border-top: 1px solid rgba(127,127,127,.25); }
+  .ah { font-size: 12px; font-weight: 600; display: flex; justify-content: space-between; gap: 8px; }
+  .ah span { font-weight: 400; opacity: .6; font-size: 11px; }
+  .alist { margin-top: 6px; font-size: 12px; line-height: 1.5; }
+  .alist .row { display: flex; justify-content: space-between; gap: 8px; padding: 2px 0; }
+  .alist .nm { font-weight: 600; }
+  .alist .st { opacity: .65; font-variant-numeric: tabular-nums; }
+  .alist .todo { color: #d97706; font-weight: 700; }
+  .alist .ok { opacity: .6; }
 </style>
 </head>
 <body>
@@ -36,6 +45,11 @@
   </label>
 
   <div class="state" id="state"></div>
+
+  <div class="ausbau">
+    <div class="ah">Ausbau nötig <span id="astand"></span></div>
+    <div id="alist" class="alist">lade …</div>
+  </div>
 
   <div class="foot">
     Nur Anzeige: das Spiel selbst wird nicht verändert.<br>
