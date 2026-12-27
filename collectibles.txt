@@ -65,3 +65,6 @@ d85dd693901cfbd921a319e29da941ef7b4f36ef
 41295d3a07b1854f2f4c77204bd926b990a93da3
 056d1a5f07e3d083f263b9dfcbb613c1e2d81423
 e8b0964e64bc070f6eede3b57bac14156e8baf64
+
+# Leder (Felle) auf Trixi-Eisenbergs Insel, Marker sichtbar + Feldbestaetigung 25.12.
+042b82798ba3d4a0f9bc74778981cd82a0311c2c
